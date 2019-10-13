@@ -16,6 +16,11 @@
 ## Modules
 
 * **[Module 03 - 02 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-03-02-Output)**
+* **[Module 04 - 02 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-04-02-Output)**
+* **[Module 06 - 04 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-06-04-Output)**
+* **[Module 08 - 06 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-08-06-Output)**
+* **[Module 12 - 10 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-12-10-Output)**
+* **[Module 12 - 12 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-12-12-Output)**
 
 ## Core
 
