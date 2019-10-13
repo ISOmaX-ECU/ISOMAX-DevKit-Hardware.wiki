@@ -14,6 +14,11 @@
 * **[Setting up](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up)** **(start here)**
 
 
+
+## Modules
+
+* **[Module 03 - 02 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Module-03---02-Output)**
+
 ## Core
 
 
