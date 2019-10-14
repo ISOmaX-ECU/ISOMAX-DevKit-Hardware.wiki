@@ -10,6 +10,9 @@ Modul 03 - 02 Output
 </table>
 
 
+Dieses Modul besitzt auf der Leistungsseite 3 Kanäle, 
+davon 1 Einspeisung und 2 Ausgangskanäle
+
 
 
 
