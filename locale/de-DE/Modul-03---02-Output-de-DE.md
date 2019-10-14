@@ -14,6 +14,9 @@ Dieses Modul besitzt auf der Leistungsseite 3 Kanäle,
 davon 1 Einspeisung und 2 Ausgangskanäle
 
 
+Schaltplan: [Schaltplan Modul 03 - 02 Output](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/blob/master/schematics/Module-03---02-Output.pdf)
+
+
 
 
 
