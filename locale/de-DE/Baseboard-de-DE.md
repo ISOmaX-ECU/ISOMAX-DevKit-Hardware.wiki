@@ -1,1 +1,0 @@
-Baseboard de DE
