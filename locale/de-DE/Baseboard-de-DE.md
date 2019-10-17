@@ -8,6 +8,8 @@ Die Basisplatine kann mit 3 Unterschiedlichen Modultypen bestückt werden:
 
 
 
+***
+
 als CPU Module werden Stand Oktober 2019 unterstützt. 
 Siehe auch [espressif products ordering information en](https://www.espressif.com/sites/default/files/documentation/espressif_products_ordering_information_en.pdf)
 
@@ -18,4 +20,10 @@ Siehe auch [espressif products ordering information en](https://www.espressif.co
 * ESP32-DevKitC-VIB
 
 Infos und getting-started zum DevKitC von Espressif findet man unter folgendem Link: [get started devkitc](https://docs.espressif.com/projects/esp-idf/en/latest/hw-reference/get-started-devkitc.html)
+
+
+***
+
+die Power Module haben je eine "Control" und eine "Power" Seite. 
+
 
