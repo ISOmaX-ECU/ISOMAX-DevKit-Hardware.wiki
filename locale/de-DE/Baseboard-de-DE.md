@@ -25,5 +25,5 @@ Infos und getting-started zum DevKitC von Espressif findet man unter folgendem L
 ***
 
 die Power Module haben je eine "Control" und eine "Power" Seite. 
-
+![Seite](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/raw/master/images/PowerModulesExplain.jpg)
 
