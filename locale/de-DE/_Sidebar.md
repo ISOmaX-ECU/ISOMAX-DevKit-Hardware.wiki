@@ -13,6 +13,10 @@
 
 ## Basisplatine
 * **[Basisplatine](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-de-DE)**
+* **[Basisplatine leer](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-Empty-de-DE)**
+* **[Basisplatine Beispielbestückung](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-ExamplePopulation-de-DE)**
+
+## Feldverkabelung
 
 
 ## Module
