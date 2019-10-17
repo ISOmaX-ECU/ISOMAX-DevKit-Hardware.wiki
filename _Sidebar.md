@@ -11,6 +11,8 @@
 * **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ)**
 * **[Setting up](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up)** **(start here)**
 
+## Baseboard
+* **[Baseboard](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard)**
 
 
 ## Modules

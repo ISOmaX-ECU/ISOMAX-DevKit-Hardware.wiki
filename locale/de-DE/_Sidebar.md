@@ -11,6 +11,8 @@
 * **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ-de-DE)**
 * **[Installation](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up-de-DE)** **(fang hier an)**
 
+## Basisplatine
+* **[Basisplatine](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-de-DE)**
 
 
 ## Module
