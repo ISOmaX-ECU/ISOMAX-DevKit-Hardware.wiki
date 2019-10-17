@@ -16,3 +16,6 @@ Siehe auch [espressif products ordering information en](https://www.espressif.co
 * ESP32-DevKitC-S1
 * ESP32-DevKitC-VB
 * ESP32-DevKitC-VIB
+
+Infos und getting-started zum DevKitC von Espressif findet man unter folgendem Link: [get started devkitc](https://docs.espressif.com/projects/esp-idf/en/latest/hw-reference/get-started-devkitc.html)
+
