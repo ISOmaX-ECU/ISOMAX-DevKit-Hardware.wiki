@@ -153,6 +153,11 @@ Schritt 19:
 
 Schritt 20:
 
+nun entpackt man das Eclipse zum Beispiel auf C:\eclipse. 
+Ein Startversuch "eclipse.exe" wird feststellen dass eine Fehlermeldung aufgrund fehlendem JAVA kommt. 
+
+
+
 ![20](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/20.png)
 
 Schritt 21:
