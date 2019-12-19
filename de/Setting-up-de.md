@@ -47,8 +47,16 @@ bei diesem Bild ist es weniger tragisch
 
 Schritt 8:
 
+
+![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08.png)
+
+Schritt 9:
+
 WICHTIG !!
 hier release/v4.0 wählen. Das ist der Release Candidate 4.0
+
+das "latest" hat im Moment Probleme in der PWM Ansteuerung (Stand 2019-12)
+
 Es handelt sich noch nicht um ein fertiges Release. (das wäre v3.3.1)
 siehe:
 https://github.com/espressif/esp-idf/releases
@@ -57,16 +65,12 @@ das Verzeichnis: C:\Users\hoepffr\Desktop\esp-idf muss zwingend ohne Leerzeichen
 mir persönlich gefällt C:\Users\hoepffr\esp-idf besser
 weil ich den Ornder nicht auf dem Desktop haben möchte.
 
-![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08.png)
-
-Schritt 9:
-
-C:\Users\hoepffr\.espressif
-auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
-
 ![09](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/09.png)
 
 Schritt 10:
+
+C:\Users\hoepffr\.espressif
+auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
 
 ![10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/10.png)
 
