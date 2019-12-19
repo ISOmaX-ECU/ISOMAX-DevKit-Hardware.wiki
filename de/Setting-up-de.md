@@ -115,6 +115,9 @@ idf.py flash
 idf.py monitor
 
 
+so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
+
+
 ![16](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/16.png)
 
 Schritt 17:
@@ -257,20 +260,29 @@ Workbench
 
 Schritt 36:
 
-IMMER wenn man einen neuen Workspace aufmacht:
-IMMER
-https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-esp-idf-tools
 
 ![36](htts://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/36.png)
 
 Schritt 37:
+
+IMMER wenn man einen neuen Workspace aufmacht:
+IMMER
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-esp-idf-tools
+
+
 ![37](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/37.png)
 
 Schritt 38:
 
+sollte dann so aussehen. 
+
 ![38](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/38.png)
 
 Schritt 39:
+
+Zeit für das erste Projekt. 
+
+
 
 ![39](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/39.png)
 
@@ -284,6 +296,8 @@ Schritt 41:
 
 Schritt 42:
 
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
+
 ![42](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/42.png)
 
 Schritt 43:
@@ -292,11 +306,16 @@ Schritt 43:
 
 Schritt 44:
 
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#viewing-serial-output
+
 ![44](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/44.png)
 
 Schritt 45:
 
 ![45](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45.png)
+
+![45a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45a.png)
+
 
 Schritt 46:
 
