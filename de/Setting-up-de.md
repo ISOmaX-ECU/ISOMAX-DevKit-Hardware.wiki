@@ -97,9 +97,13 @@ Schritt 15:
 Schritt 16:
 
 idf.py menuconfig
+
 idf.py build
+
 idf.py flash
+
 idf.py monitor
+
 
 ![16](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/16.png)
 
