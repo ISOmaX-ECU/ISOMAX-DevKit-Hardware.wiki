@@ -6,15 +6,25 @@ Schritt 1:
 https://docs.espressif.com/projects/esp-idf/en/latest/get-started/
 
 Schritt 2: 
+
 https://docs.espressif.com/projects/esp-idf/en/latest/get-started/#get-started-get-prerequisites
+
 ![02](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/02.png)
+
 Schritt 3:
+
 https://docs.espressif.com/projects/esp-idf/en/latest/get-started/windows-setup.html
+
 ![03](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/03.png)
+
 Schritt 4:
+
 https://dl.espressif.com/dl/esp-idf-tools-setup-2.2.exe
+
 ![04](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/04.png)
+
 Schritt 5:
+
 ![05](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/05.png)
 Schritt 6:
 ![06](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06.png)
