@@ -97,12 +97,17 @@ Schritt 15:
 Schritt 16:
 
 idf.py menuconfig
+idf.py build
+idf.py flash
+idf.py monitor
 
 ![16](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/16.png)
 
 Schritt 17:
 
-idf.py build
+
+
+https://www.eclipse.org/
 
 ![17](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/17.png)
 
