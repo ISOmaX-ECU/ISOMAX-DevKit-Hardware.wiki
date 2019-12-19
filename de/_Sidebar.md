@@ -1,4 +1,4 @@
-| [![en](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home) | [![de](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home-de) |
+| [![en](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home) | [![de](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home |
 | - | - |
 
 
@@ -8,8 +8,8 @@
 
 * **[Startseite](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home)**
 * **[Konfiguration](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Configuration)**
-* **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ-de)**
-* **[Installation](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up-de)** **(fang hier an)**
+* **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ)**
+* **[Installation](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up)** **(fang hier an)**
 
 ## Basisplatine
 * **[Basisplatine](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard)**
