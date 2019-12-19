@@ -162,6 +162,18 @@ Ein Startversuch "eclipse.exe" wird feststellen dass eine Fehlermeldung aufgrund
 
 Schritt 21:
 
+Eclipse schlägt folgendes vor: 
+https://download.eclipse.org/oomph/jre/ 
+das verweist dann auf https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html und wenn man das runterladen will braucht man einen Account bei Oracle 
+
+Da wir darauf keine Lust haben laden wir: 
+https://www.java.com/de/download/manual.jsp
+https://javadl.oracle.com/webapps/download/AutoDL?BundleId=240728_5b13a193868b4bf28bcb45c792fce896
+Windows Offline (64-Bit)
+jre-8u231-windows-x64.exe
+
+
+
 ![21](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/21.png)
 
 Schritt 22:
@@ -170,13 +182,28 @@ Schritt 22:
 
 Schritt 23:
 
+
+Jetzt kann man Eclipse wirklich starten: 
+
+den vorgeschlagenen Workspace können wir für den Anfang übernehmen: 
+
 ![23](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/23.png)
 
 Schritt 24:
 
+hier wählen wir rechts oben "Workbench"
+
 ![24](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/24.png)
 
 Schritt 25:
+
+
+https://docs.espressif.com/projects/esp-idf/en/latest/get-started/eclipse-setup.html
+
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md
+
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-idf-plugins-using-update-site-url
+
 
 ![25](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/25.png)
 
