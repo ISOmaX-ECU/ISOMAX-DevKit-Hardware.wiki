@@ -233,21 +233,33 @@ Schritt 31:
 
 Schritt 32:
 
+Install anyway
+
 ![32](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/32.png)
 
 Schritt 33:
+
+Accept
 
 ![33](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/33.png)
 
 Schritt 34:
 
+Restart
+
 ![34](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/34.png)
 
 Schritt 35:
 
+Workbench
+
 ![35](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/35.png)
 
 Schritt 36:
+
+IMMER wenn man einen neuen Workspace aufmacht:
+IMMER
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-esp-idf-tools
 
 ![36](htts://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/36.png)
 
