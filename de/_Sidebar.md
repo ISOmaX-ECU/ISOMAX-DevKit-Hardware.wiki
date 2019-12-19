@@ -1,4 +1,4 @@
-| [![en](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home) | [![de](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home |
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home) | [![de-DE](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Home) |
 | - | - |
 
 
