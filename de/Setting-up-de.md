@@ -46,7 +46,19 @@ bei diesem Bild ist es weniger tragisch
 ![07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/07.png)
 
 Schritt 8:
+
+WICHTIG !!
+hier release/v4.0 wählen. Das ist der Release Candidate 4.0
+Es handelt sich noch nicht um ein fertiges Release. (das wäre v3.3.1)
+siehe:
+https://github.com/espressif/esp-idf/releases
+Noch wichtig:
+das Verzeichnis: C:\Users\hoepffr\Desktop\esp-idf muss zwingend ohne Leerzeichen, ohne Umlaute sein !
+mir persönlich gefällt C:\Users\hoepffr\esp-idf besser
+weil ich den Ornder nicht auf dem Desktop haben möchte.
+
 ![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08.png)
+
 Schritt 9:
 ![09](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/09.png)
 Schritt 10:
