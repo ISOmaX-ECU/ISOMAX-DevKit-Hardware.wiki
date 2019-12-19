@@ -102,6 +102,8 @@ idf.py menuconfig
 
 Schritt 17:
 
+idf.py build
+
 ![17](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/17.png)
 
 Schritt 18:
