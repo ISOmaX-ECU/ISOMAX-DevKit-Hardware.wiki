@@ -134,19 +134,9 @@ https://www.eclipse.org/downloads/
 
 https://www.eclipse.org/downloads/packages/
 
-https://www.eclipse.org/downloads/packages/release/2019-09/r
+https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2019-12/R/eclipse-jee-2019-12-R-win32-x86_64.zip
 
-eclipse-cpp-2019-09-R-win32-x86_64.zip
-
-mit der Eclipse Version 2019-12 haben wir Probleme beim Indexer festgestellt. 
-
-Wir empfehlen daher die Version 2019-09. 
-
-https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2019-09/R/eclipse-cpp-2019-09-R-win32-x86_64.zip
-
-CDT muss man nicht seperat installieren. das kommt bei diesem eclipse-cpp-2019-09-R-win32-x86_64.zip gleich mit. 
-
-
+(die Probleme mit dem Indexer sind behoben)
 
 ![18](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/18.png)
 
