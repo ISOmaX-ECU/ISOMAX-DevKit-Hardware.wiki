@@ -10,6 +10,7 @@
 * **[Konfiguration](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Configuration-de)**
 * **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ-de)**
 * **[Installation](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up-de)** **(fang hier an)**
+* **[Installation eclipse alt](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up-de-old-eclipse)** **(fang hier an)**
 
 ## Basisplatine
 * **[Basisplatine](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-de)**
