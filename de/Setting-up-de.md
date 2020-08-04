@@ -123,6 +123,7 @@ so, hier könnte man von der Kommandozeile aus bereits arbeiten.
 Schritt 17:
 
 Wir haben einen schnelleren Weg jetzt: 
+https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/raw/master/download/eclipse-cpp-2020-06-R-win32-x86_64_with_jdk-14.0.2_windows-x64_bin_with_Espressif_IDF_Plugin_for_Eclipse.zip
 
 
 https://www.eclipse.org/
