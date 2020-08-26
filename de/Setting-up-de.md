@@ -170,6 +170,8 @@ sollte dann so aussehen.
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
 
 ![Schritt_23](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_23.png)
+![Schritt_23a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_23a.png)
+
 
 ## Schritt_24:
 
