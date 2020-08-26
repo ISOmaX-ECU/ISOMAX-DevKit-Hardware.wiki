@@ -2,6 +2,7 @@ Installation
 
 
 Schritt 1: 
+
 Hintergrundinfos gibt es hier: 
 https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/
 
