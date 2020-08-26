@@ -33,24 +33,19 @@ bei diesem Bild ist es weniger tragisch
 Schritt 4:
 
 
-![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08.png)
-
-Schritt 5:
-
 https://dl.espressif.com/dl/esp-idf/releases/esp-idf-v4.1.zip
 
-WICHTIG !!
-hier release/v4.0 wählen. Das ist der Release Candidate 4.0
-
-das "latest" hat im Moment Probleme in der PWM Ansteuerung (Stand 2019-12)
-
-Es handelt sich noch nicht um ein fertiges Release. (das wäre v3.3.1)
-siehe:
-https://github.com/espressif/esp-idf/releases
-Noch wichtig:
+herunterladen und entpacken. 
 das Verzeichnis: C:\Users\hoepffr\Desktop\esp-idf muss zwingend ohne Leerzeichen, ohne Umlaute sein !
 mir persönlich gefällt C:\Users\hoepffr\esp-idf besser
 weil ich den Ornder nicht auf dem Desktop haben möchte.
+
+![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08a.png)
+
+Schritt 5:
+
+
+
 
 ![09](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/09.png)
 
