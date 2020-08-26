@@ -74,28 +74,28 @@ Schritt_11:
 
 
 
-Schritt_12:
+> Schritt_12:
 
-idf.py menuconfig
+> idf.py menuconfig
 
-idf.py build
+> idf.py build
 
-https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#step-6-connect-your-device
+> https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#step-6-connect-your-device
 
-https://docs.espressif.com/projects/esp-idf/en/latest/get-started/establish-serial-connection.html
+> https://docs.espressif.com/projects/esp-idf/en/latest/get-started/establish-serial-connection.html
 
-https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+> https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
-https://www.ftdichip.com/Drivers/VCP.htm
+> https://www.ftdichip.com/Drivers/VCP.htm
 
-https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md#introduction-to-the-esp-prog-board
+> https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md#introduction-to-the-esp-prog-board
 
-idf.py flash
+> idf.py flash
 
-idf.py monitor
+> idf.py monitor
 
 
-so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
+> so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
 
 
 ![Schritt_12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_12.png)
