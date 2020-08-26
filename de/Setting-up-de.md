@@ -22,13 +22,13 @@ Python 3.7 ist OK
 Python 3.8 ist OK
 jeweils die 64 bit Versionen. 
 
-![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_03.png)
+![Schritt_03](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_03.png)
 
 Schritt_04:
 
 bei diesem Bild ist es weniger tragisch
 
-![07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_04.png)
+![Schritt_04](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_04.png)
 
 Schritt_05:
 
@@ -40,7 +40,7 @@ das Verzeichnis: C:\Users\mail\Desktop\esp-idf muss zwingend ohne Leerzeichen, o
 mir persönlich gefällt C:\Users\mail\esp-idf besser
 weil ich den Ornder nicht auf dem Desktop haben möchte.
 
-![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_05.png)
+![Schritt_05](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_05.png)
 
 
 Schritt_06:
@@ -48,29 +48,29 @@ Schritt_06:
 C:\Users\mail\ .espressif
 auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
 
-![10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_06.png)
+![Schritt_06](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_06.png)
 
 Schritt_07:
 
-![11](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/11.png)
+![Schritt_07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_07.png)
 
-Schritt 12:
+Schritt_08:
 
-![12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/12.png)
+![Schritt_08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_08.png)
 
-Schritt 13:
+Schritt_09:
 
-![13](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/13.png)
+![Schritt_09](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_09.png)
 
-Schritt 14:
+Schritt_10:
 
-![14](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/14.png)
+![Schritt_10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_10.png)
 
-Schritt 15:
+Schritt_11:
 
-![15](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/15.png)
+![Schritt_11](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_11.png)
 
-Schritt 16:
+
 
 idf.py menuconfig
 
