@@ -34,6 +34,8 @@ Schritt 4:
 
 Schritt 5:
 
+https://dl.espressif.com/dl/esp-idf/releases/esp-idf-v4.1.zip
+
 WICHTIG !!
 hier release/v4.0 wählen. Das ist der Release Candidate 4.0
 
