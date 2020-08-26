@@ -1,7 +1,7 @@
-Installation
+# Installation
 
 
-Schritt_01: 
+## Schritt_01: 
 
 > Hintergrundinfos gibt es hier: 
 > https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/
@@ -9,7 +9,7 @@ Schritt_01:
 Fange mit dieser Datei an. 
 https://dl.espressif.com/dl/esp-idf-tools-setup-2.3.exe
 
-Schritt_02:
+## Schritt_02:
 
 ![Schritt_02](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_02.png)
 
