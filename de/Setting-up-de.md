@@ -18,6 +18,9 @@ Schritt 2a:
 wenn das so aussieht ist es toll.
 wenn du in dieser Maske irgendwas von Python 3.7-32bit oder 2.7 liest: bitte die Installation abbrechen, sämtliche Python Versionen deinstallieren, und Setup neu aufrufen.
 wir haben massive Probleme festgestellt wenn dieser Punkt missachtet wird.
+Python 3.7 ist OK
+Python 3.8 ist OK
+jeweils die 64 bit Versionen. 
 
 ![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06a.png)
 
