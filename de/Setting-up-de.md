@@ -75,17 +75,29 @@ auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
 
 
 > ## Schritt_12:
+>
 > idf.py menuconfig
+>
 > idf.py build
+>
 > https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#step-6-connect-your-device
+>
 > https://docs.espressif.com/projects/esp-idf/en/latest/get-started/establish-serial-connection.html
+>
 > https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+>
 > https://www.ftdichip.com/Drivers/VCP.htm
+>
 > https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md#introduction-to-the-esp-prog-board
+>
 > idf.py flash
+>
 > idf.py monitor
+>
 > so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
+>
 >![Schritt_12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_12.png)
+
 
 ## Schritt_13:
 Installation von Eclipse.
