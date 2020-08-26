@@ -1,7 +1,7 @@
 Installation
 
 
-Schritt 1: 
+Schritt_01: 
 
 > Hintergrundinfos gibt es hier: 
 > https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/
@@ -9,11 +9,11 @@ Schritt 1:
 Fange mit dieser Datei an. 
 https://dl.espressif.com/dl/esp-idf-tools-setup-2.3.exe
 
-Schritt 2:
+Schritt_02:
 
-![06](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06.png)
+![Schritt_02](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_02.png)
 
-Schritt 2a:
+Schritt_03:
 
 wenn das so aussieht ist es toll.
 wenn du in dieser Maske irgendwas von Python 3.7-32bit oder 2.7 liest: bitte die Installation abbrechen, sämtliche Python Versionen deinstallieren, und Setup neu aufrufen.
@@ -22,15 +22,15 @@ Python 3.7 ist OK
 Python 3.8 ist OK
 jeweils die 64 bit Versionen. 
 
-![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06a.png)
+![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_03.png)
 
-Schritt 3:
+Schritt_04:
 
 bei diesem Bild ist es weniger tragisch
 
-![07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/07.png)
+![07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_04.png)
 
-Schritt 4:
+Schritt_05:
 
 
 https://dl.espressif.com/dl/esp-idf/releases/esp-idf-v4.1.zip
@@ -40,17 +40,17 @@ das Verzeichnis: C:\Users\mail\Desktop\esp-idf muss zwingend ohne Leerzeichen, o
 mir persönlich gefällt C:\Users\mail\esp-idf besser
 weil ich den Ornder nicht auf dem Desktop haben möchte.
 
-![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08a.png)
+![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_05.png)
 
 
-Schritt 5:
+Schritt_06:
 
 C:\Users\mail\ .espressif
 auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
 
-![10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/10.png)
+![10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_06.png)
 
-Schritt 11:
+Schritt_07:
 
 ![11](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/11.png)
 
