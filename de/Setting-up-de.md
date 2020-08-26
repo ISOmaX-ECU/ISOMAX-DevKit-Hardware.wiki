@@ -72,6 +72,10 @@ Schritt_11:
 
 
 
+
+
+Schritt_12:
+
 idf.py menuconfig
 
 idf.py build
@@ -94,7 +98,7 @@ idf.py monitor
 so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
 
 
-![16](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/16.png)
+![Schritt_12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_12.png)
 
 Schritt 17:
 
