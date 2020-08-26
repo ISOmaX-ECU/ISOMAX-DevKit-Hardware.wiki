@@ -143,31 +143,31 @@ Zeit für das erste Projekt.
 
 ![39](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/39.png)
 
-Schritt 40:
+## Schritt 40:
 
 ![40](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/40.png)
 
-Schritt 41:
+## Schritt 41:
 
 ![41](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/41.png)
 
-Schritt 42:
+## Schritt 42:
 
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
 
 ![42](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/42.png)
 
-Schritt 43:
+## Schritt 43:
 
 ![43](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/43.png)
 
-Schritt 44:
+## Schritt 44:
 
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#viewing-serial-output
 
 ![44](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/44.png)
 
-Schritt 45:
+## Schritt 45:
 
 https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/ledc.html
 
@@ -176,7 +176,7 @@ https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/
 ![45a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45a.jpeg)
 
 
-Schritt 46:
+## Schritt 46:
 
 jetzt richten wir JTAG ein. 
 
@@ -199,13 +199,13 @@ https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/
 
 
 
-Schritt 47:
+## Schritt 47:
 
 openocd --version
 
 ![47](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/47.png)
 
-Schritt 48:
+## Schritt 48:
 
 https://docs.espressif.com/projects/esp-idf/en/v4.0-beta2/api-guides/jtag-debugging/index.html
 
@@ -219,7 +219,7 @@ falsch: https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-de
 
 ![48](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/48.png)
 
-Schritt 49:
+## Schritt 49:
 
 https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/debugging-examples.html#jtag-debugging-examples-eclipse
 
@@ -227,14 +227,14 @@ https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/
 
 ![49](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/49.png)
 
-Schritt 50:
+## Schritt 50:
 
 ![50](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/50.png)
 
-Schritt 51:
+## Schritt 51:
 
 ![51](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/51.png)
 
-Schritt 52:
+## Schritt 52:
 
 ![52](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/52.png)
