@@ -127,7 +127,7 @@ Workbench
 ## Schritt_16:
 
 
-![Schritt_16](htts://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_16.png)
+![Schritt_15](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_16.png)
 
 ## Schritt_17:
 
@@ -140,11 +140,13 @@ https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing
 
 ## Schritt_18:
 
-sollte dann so aussehen. 
+
 
 ![Schritt_18](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_18.png)
 
 ## Schritt_19:
+
+sollte dann so aussehen. 
 
 ![Schritt_19](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_19.png)
 
@@ -155,98 +157,34 @@ Zeit für das erste Projekt.
 
 ![39](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/39.png)
 
-## Schritt 40:
+## Schritt_20:
 
 ![40](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/40.png)
 
-## Schritt 41:
+## Schritt_21:
 
 ![41](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/41.png)
 
-## Schritt 42:
+## Schritt_22:
 
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
 
 ![42](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/42.png)
 
-## Schritt 43:
+## Schritt_23:
 
 ![43](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/43.png)
 
-## Schritt 44:
+## Schritt_24:
 
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#viewing-serial-output
 
 ![44](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/44.png)
 
-## Schritt 45:
+## Schritt_25:
 
 https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/ledc.html
 
 ![45](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45.png)
 
 ![45a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45a.jpeg)
-
-
-## Schritt 46:
-
-jetzt richten wir JTAG ein. 
-
-https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/configure-wrover.html
-
-https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md
-
-![46](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/46.png)
-
-
-![46a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/46a.jpeg)
-
-![46b](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/46b.jpeg)
-
-![46c](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/46c.jpeg)
-
-
-https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/configure-other-jtag.html
-
-
-
-
-## Schritt 47:
-
-openocd --version
-
-![47](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/47.png)
-
-## Schritt 48:
-
-https://docs.espressif.com/projects/esp-idf/en/v4.0-beta2/api-guides/jtag-debugging/index.html
-
-openocd -f interface/ftdi/esp32_devkitj_v1.cfg -f board/esp-wroom-32.cfg
-
-https://docs.espressif.com/projects/esp-idf/en/v4.0-beta2/api-guides/jtag-debugging/index.html
-
-falsch: openocd -f board/esp32-wrover-kit-3.3v.cfg
-
-falsch: https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/index.html
-
-![48](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/48.png)
-
-## Schritt 49:
-
-https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/debugging-examples.html#jtag-debugging-examples-eclipse
-
-https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/jtag-debugging/using-debugger.html#jtag-debugging-using-debugger-eclipse
-
-![49](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/49.png)
-
-## Schritt 50:
-
-![50](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/50.png)
-
-## Schritt 51:
-
-![51](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/51.png)
-
-## Schritt 52:
-
-![52](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/52.png)

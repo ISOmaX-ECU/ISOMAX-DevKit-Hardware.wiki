@@ -10,6 +10,7 @@
 * **[Konfiguration](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Configuration-de)**
 * **[FAQ](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/FAQ-de)**
 * **[Installation](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Setting-up-de)** **(fang hier an)**
+* **[JTAG](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/JTAG-de)**
 
 ## Basisplatine
 * **[Basisplatine](https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/wiki/Baseboard-de)**
