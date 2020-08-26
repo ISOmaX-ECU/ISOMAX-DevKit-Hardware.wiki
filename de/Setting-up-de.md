@@ -151,40 +151,39 @@ sollte dann so aussehen.
 ![Schritt_19](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_19.png)
 
 
-Zeit für das erste Projekt. 
+## Schritt_20: Zeit für das erste Projekt. 
 
 
 
-![39](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/39.png)
-
-## Schritt_20:
-
-![40](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/40.png)
+![Schritt_20](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_20.png)
 
 ## Schritt_21:
 
-![41](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/41.png)
+![Schritt_21](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_21.png)
 
 ## Schritt_22:
 
-https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
-
-![42](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/42.png)
+![Schritt_22](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_22.png)
 
 ## Schritt_23:
 
-![43](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/43.png)
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#configuring-launch-target
+
+![Schritt_23](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_23.png)
 
 ## Schritt_24:
 
-https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#viewing-serial-output
-
-![44](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/44.png)
+![Schritt_24](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_24.png)
 
 ## Schritt_25:
 
+https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#viewing-serial-output
+
+![Schritt_25](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_25.png)
+
+## Schritt_26:
+
 https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/peripherals/ledc.html
 
-![45](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45.png)
 
-![45a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/45a.jpeg)
+![Schritt_26](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_26.jpeg)
