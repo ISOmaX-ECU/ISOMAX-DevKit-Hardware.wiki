@@ -75,36 +75,27 @@ Schritt_11:
 
 
 > Schritt_12:
-
 > idf.py menuconfig
-
 > idf.py build
-
 > https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#step-6-connect-your-device
-
 > https://docs.espressif.com/projects/esp-idf/en/latest/get-started/establish-serial-connection.html
-
 > https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
-
 > https://www.ftdichip.com/Drivers/VCP.htm
-
 > https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md#introduction-to-the-esp-prog-board
-
 > idf.py flash
-
 > idf.py monitor
-
-
 > so, hier könnte man von der Kommandozeile aus bereits arbeiten. 
+>![Schritt_12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_12.png)
 
-
-![Schritt_12](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_12.png)
-
-Schritt 17:
-
+Schritt_13:
+Installation von Eclipse.
 Wir haben einen schnelleren Weg jetzt: 
-https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/raw/master/download/eclipse-cpp-2020-06-R-win32-x86_64_with_jdk-14.0.2_windows-x64_bin_with_Espressif_IDF_Plugin_for_Eclipse.zip
+https://github.com/ISOMAX/ISOMAX-DevKit-Hardware/raw/master/download/eclipse-cpp-2020-06-R-win32-x86_64_with_jdk-14.0.2_windows-x64_bin_with_Espressif_IDF_Plugin_for_Eclipse_v1.2.1.zip
 
+man entpackt das auf c:\
+und ruft die eclipse.exe im Verzeichnis c:\eclipse auf. 
+
+kein Java, kein Eclipse Plugin mehr installieren, ist alles drin. 
 
 Schritt 23:
 
