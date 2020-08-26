@@ -22,7 +22,7 @@ Python 3.7 ist OK
 Python 3.8 ist OK
 jeweils die 64 bit Versionen. 
 
-![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_03.png)
+![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_03.png =598x464)
 
 Schritt_04:
 
