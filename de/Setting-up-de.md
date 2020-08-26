@@ -9,13 +9,7 @@ Schritt 1:
 Fange mit dieser Datei an. 
 https://dl.espressif.com/dl/esp-idf-tools-setup-2.3.exe
 
-![04](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/04.png)
-
-Schritt 5:
-
-![05](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/05.png)
-
-Schritt 6:
+Schritt 2:
 
 ![06](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06.png)
 
