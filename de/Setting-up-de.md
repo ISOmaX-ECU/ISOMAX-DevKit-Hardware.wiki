@@ -43,7 +43,7 @@ weil ich den Ornder nicht auf dem Desktop haben möchte.
 ![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08a.png)
 
 
-Schritt 10:
+Schritt 5:
 
 C:\Users\hoepffr\.espressif
 auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
