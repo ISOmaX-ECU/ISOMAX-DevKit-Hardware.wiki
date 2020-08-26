@@ -13,7 +13,7 @@ Schritt 2:
 
 ![06](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06.png)
 
-Schritt 6a:
+Schritt 2a:
 
 wenn das so aussieht ist es toll.
 wenn du in dieser Maske irgendwas von Python 3.7-32bit oder 2.7 liest: bitte die Installation abbrechen, sämtliche Python Versionen deinstallieren, und Setup neu aufrufen.
@@ -21,18 +21,18 @@ wir haben massive Probleme festgestellt wenn dieser Punkt missachtet wird.
 
 ![06a](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/06a.png)
 
-Schritt 7:
+Schritt 3:
 
 bei diesem Bild ist es weniger tragisch
 
 ![07](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/07.png)
 
-Schritt 8:
+Schritt 4:
 
 
 ![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08.png)
 
-Schritt 9:
+Schritt 5:
 
 WICHTIG !!
 hier release/v4.0 wählen. Das ist der Release Candidate 4.0
