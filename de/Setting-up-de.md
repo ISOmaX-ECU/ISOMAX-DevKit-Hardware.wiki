@@ -36,8 +36,8 @@ Schritt 4:
 https://dl.espressif.com/dl/esp-idf/releases/esp-idf-v4.1.zip
 
 herunterladen und entpacken. 
-das Verzeichnis: C:\Users\hoepffr\Desktop\esp-idf muss zwingend ohne Leerzeichen, ohne Umlaute sein !
-mir persönlich gefällt C:\Users\hoepffr\esp-idf besser
+das Verzeichnis: C:\Users\mail\Desktop\esp-idf muss zwingend ohne Leerzeichen, ohne Umlaute sein !
+mir persönlich gefällt C:\Users\mail\esp-idf besser
 weil ich den Ornder nicht auf dem Desktop haben möchte.
 
 ![08](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/08a.png)
@@ -45,7 +45,7 @@ weil ich den Ornder nicht auf dem Desktop haben möchte.
 
 Schritt 5:
 
-C:\Users\hoepffr\.espressif
+C:\Users\mail\ .espressif
 auch dieser Ordner darf keine Umlaute oder Leerzeichen haben
 
 ![10](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/10.png)
