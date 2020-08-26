@@ -97,94 +97,34 @@ und ruft die eclipse.exe im Verzeichnis c:\eclipse auf.
 
 kein Java, kein Eclipse Plugin mehr installieren, ist alles drin. 
 
-Schritt 23:
+Schritt_14:
 
 
 Jetzt kann man Eclipse wirklich starten: 
 
 den vorgeschlagenen Workspace können wir für den Anfang übernehmen: 
 
-![23](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/23.png)
+![Schritt_14](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_14.png)
 
-Schritt 24:
-
-hier wählen wir rechts oben "Workbench"
-
-![24](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/24.png)
-
-Schritt 25:
-
-
-https://docs.espressif.com/projects/esp-idf/en/latest/get-started/eclipse-setup.html
-
-https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md
-
-https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-idf-plugins-using-update-site-url
-
-
-![25](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/25.png)
-
-Schritt 26:
-
-![26](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/26.png)
-
-Schritt 27:
-
-![27](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/27.png)
-
-Schritt 28:
-
-![28](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/28.png)
-
-Schritt 29:
-
-![29](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/29.png)
-
-Schritt 30:
-
-![30](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/30.png)
-
-Schritt 31:
-
-![31](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/31.png)
-
-Schritt 32:
-
-Install anyway
-
-![32](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/32.png)
-
-Schritt 33:
-
-Accept
-
-![33](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/33.png)
-
-Schritt 34:
-
-Restart
-
-![34](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/34.png)
-
-Schritt 35:
+Schritt_15:
 
 Workbench
 
-![35](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/35.png)
+![Schritt_15](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_15.png)
 
-Schritt 36:
+Schritt_16:
 
 
-![36](htts://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/36.png)
+![Schritt_16](htts://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_16.png)
 
-Schritt 37:
+Schritt_17:
 
 IMMER wenn man einen neuen Workspace aufmacht:
 IMMER
 https://github.com/espressif/idf-eclipse-plugin/blob/master/README.md#installing-esp-idf-tools
 
 
-![37](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/37.png)
+![Schritt_17](https://raw.githubusercontent.com/ISOMAX/ISOMAX-DevKit-Hardware/master/images/SettingUp/Schritt_17.png)
 
 Schritt 38:
 
